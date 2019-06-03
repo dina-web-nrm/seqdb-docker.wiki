@@ -5,6 +5,9 @@ Version:      17.03.0-ce
 ## docker-compose -version
 docker-compose version 1.11.2, build dfed245
 
+
+***
+
 # docker-compose.yml
 
 version: '3.0'
@@ -34,8 +37,3 @@ services:
    volumes:
       - ./srv/logs:/opt/tomcat/logs
    network_mode: bridge
-
-#networks:
-#  default:
-#    external:
-#       name: proxy-docker_default
