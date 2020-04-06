@@ -50,3 +50,17 @@ this is the volume : db_data_psql
 3. verify the  'Specimens' :  should be 0
 4. http://seqdb-local.dina-web.net/specimens.html 
 
+##  Cnfigure seqdb
+
+see: https://github.com/dina-web-nrm/seqdb-docker/wiki/%5BTest-Machine%5D-Starta-upp-och-konfiguerar 
+ 
+
+### load data
+from this file : 
+
+### Verify  seqpublic
+http://seqpublic-local.dina-web.net/
+
+
+[] Filter by arctos
+[] Filter by arctos && a date-range
