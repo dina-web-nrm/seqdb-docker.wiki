@@ -10,7 +10,7 @@ see the end of the docker-compose.local.yml-file
 networks:
   default:
     external:
-       name: <name-of-the-file>
+       name: <name-of-the-network>
 ``` 
 
 ## volumes
