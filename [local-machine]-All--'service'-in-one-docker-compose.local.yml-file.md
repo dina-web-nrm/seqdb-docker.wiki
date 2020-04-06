@@ -55,8 +55,13 @@ this is the volume : db_data_psql
 see: https://github.com/dina-web-nrm/seqdb-docker/wiki/%5BTest-Machine%5D-Starta-upp-och-konfiguerar 
  
 
-### load data (Container name = '3000142742')
+### Felaktiga-koordinater : load data (Container name = '3000142742') 
 [from this file](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example.xlsx)
+1. http://seqdb-local.dina-web.net/specimens.html
+2. Should be 96 specimens
+
+### WGS84: load data (change -> Container name = '3000142746')
+[from this file, wgs](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example-wgs84.xlsx)
 1. http://seqdb-local.dina-web.net/specimens.html
 2. Should be 96 specimens
 
