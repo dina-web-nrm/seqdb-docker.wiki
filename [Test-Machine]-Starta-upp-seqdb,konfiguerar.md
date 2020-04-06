@@ -34,4 +34,9 @@
 4. with container name = '3000142742'
 5. Select a Storage Type -> 'Micronic96-CGI'
 
+```
+Position	Tube	Container Name	NRMID	IndividID	Species	Sex	date	Latitude (WGS84)	Longitude (WGS84)	Municipal	County	MU09 - 1	MU09 - 2	MU10 - 1	MU10 - 2	MU05 - 1	MU05 - 2	MU23 - 1	MU23 - 2	MU51 - 1	MU51 - 2	MU59 - 1	MU59 - 2	G10L - 1	G10L- 2	MU50 - 1	MU50 - 2
+A01	4025809934	3000142742	NRM-CGI-002610	BI000030	Ursus arctos	Hona	2015-09-23	7144350	473722	Strömsund (S)	Jämtlands län (S)	104	116	151	151	127	127	173	176	142	150	246	248	172	182	130	136
+
+```
 
