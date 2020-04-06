@@ -1,4 +1,8 @@
-# version -> Version 3.37-SNAPSHOT 
+# version -> 
+
+* Version 3.37-SNAPSHOT 
+* IMAGE=seqdb:3.38-SNAPSHOT
+* IMAGEPUBLIC=seqdb-public-ui:3.35
 
 # Makefile
  
@@ -69,13 +73,15 @@ A02	4025809935	3000142742	NRM-CGI-002609	BI000030	Ursus arctos	Hona	2015-08-21	6
 
 
 ``` 
-
 ### Verify  seqpublic
 http://seqpublic-local.dina-web.net/
 
-
-
-
-- [X] Filter by arctos : http://seqpublic-local.dina-web.net/?filter[species]=arctos 
+- [X] Filter by 'arctos' : http://seqpublic-local.dina-web.net/?filter[species]=arctos 
 - [X] 96 Specimens .
-- [] Filter by arctos && a date-range (date range in the file is 2015-09-01 to 2015-12-31)
+- [ ] Filter by arctos && a date-range (date range in the file is 2015-09-01 to 2015-12-31)
+
+- https://seqpublic.nrm.se/?filter[dateFrom]=2015-09-01&filter[dateTo]=2015-12-31&filter[species]=arctos 
+- Error when filtering on date : 'Error: request failed with status code 400'
+
+
+
