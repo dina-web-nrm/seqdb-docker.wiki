@@ -25,7 +25,18 @@ this is the volume : db_data_psql
 4. stop the services : `docker-compose -f docker-compose.local.yml down`
 5. erase the volume 
 6. `docker volume rm seqdb-docker_db_data_psql `
-7. start the services : `make up`
 
+
+## start and verify database
+
+edit the docker-compose file 
+1. for seqdb -> import-sample-accounts: "true"
+
+1. start the services : `make up`
+2. Verify-db:
+3. login to the container: seqdb_prod=# docker exec -it shared_db bash
+4. login to the database: seqdb_prod=# psql -d seqdb_prod -U postgres
+5. seqdb_prod=# \dt seqdb.*
+6. seqdb_prod=# \q
 
 
