@@ -50,12 +50,12 @@ this is the volume : db_data_psql
 3. verify the  'Specimens' :  should be 0
 4. http://seqdb-local.dina-web.net/specimens.html 
 
-##  Cnfigure seqdb
+##  Configure seqdb
 
 see: https://github.com/dina-web-nrm/seqdb-docker/wiki/%5BTest-Machine%5D-Starta-upp-och-konfiguerar 
  
 
-### load data
+### load data (Container name = '3000142742')
 [from this file](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example.xlsx)
 
 ### Verify  seqpublic
