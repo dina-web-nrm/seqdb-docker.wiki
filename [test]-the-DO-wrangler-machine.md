@@ -1,4 +1,8 @@
-# History
+# DO
+* Digital Ocean Machine
+* su to correct 'user' when deploying
+
+# History of this document
 - updated : 2020-04-06 
 
 
@@ -28,34 +32,59 @@ docker-compose version 1.22.0, build f46880fe
 
 
 
+# SeqDB 
 
+## docker-compose.yml
 
-# docker-compose.yml
-
-version: '3.0'
+```
+version: '3.7'
 
 services:
-  db:
-   image: mysql:5.6
-   container_name: shared_seqdb_database
-   env_file: 
-     - ./env/.env.mysql
+  database:
+   image: postgres:9.6
+   container_name: shared_db # remmar 20190912 klockan 16:12
+   env_file:
+     - ./env/.env.postgres
    ports:
-    - 3306:3306
+      - 5432:5432
    volumes:
-     - ./db/mysql_datadir:/var/lib/mysql
-     - ./db/mysql_autoload:/docker-entrypoint-initdb.d:ro
-     - ./db/mysql_conf.d:/etc/mysql/conf.d
-   network_mode: bridge
-  
+     - ./customization/1-init-schema.sql:/docker-entrypoint-initdb.d/init_schema.sql
+     - db_data_psql:/var/lib/postgresql/data     
+       #- db_335_psql:/var/lib/postgresql/data     
+    
   seqdb:
-   image: dina/seqdb:v3.28.1b
+   image: ${IMAGE}
    container_name: seqdb
    environment:
-     - VIRTUAL_HOST=seqdb-beta.dina-web.net
-     - VIRTUAL_PORT=8080
-   links:
-     - db:db
-   volumes:
-      - ./srv/logs:/opt/tomcat/logs
-   network_mode: bridge
+      VIRTUAL_HOST: seqdb-beta.dina-web.net
+      spring.datasource.url: jdbc:postgresql://database/seqdb_prod?currentSchema=seqdb
+      spring.datasource.username: seqdb_webapp
+      spring.datasource.password: changeme
+      spring.liquibase.user: seqdb_migration
+      spring.liquibase.password: changeme2
+      spring.liquibase.contexts: schema-change, initial-data, data-migration, initial-cnc-data
+      spring.jpa.properties.hibernate.dialect: org.hibernate.dialect.PostgreSQL95Dialect
+      # true if you want to import sample account, else false
+      #import-sample-accounts: "true"
+      import-sample-accounts: "false"
+  public-ui:
+   image: seqdb-public-ui:3.35
+   container_name: seqpublic
+   environment:
+      VIRTUAL_HOST: seqpublic-beta.dina-web.net
+      spring.datasource.url: jdbc:postgresql://database/seqdb_prod?currentSchema=seqdb
+      spring.datasource.username: seqdb_webapp
+      spring.datasource.password: changeme
+      spring.liquibase.enabled: "false"
+      spring.jpa.properties.hibernate.dialect: org.hibernate.dialect.PostgreSQL95Dialect
+
+volumes:
+  db_data_psql: # test and local
+ #db_335_psql: -- production
+
+networks:
+  default:
+    external:
+       name: proxy-docker_default
+
+```
