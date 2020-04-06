@@ -8,12 +8,20 @@
 2. skapa 'user', skapa 'Account' (länka till 'user')
 3. ta bort/disable 'admin'-användaren
 
-# Group (Account -> 'View Groups')
+## Group (Account -> 'View Groups')
 
 1. Create : 'NRM-CGI'
 
 ## Specimen Collection
 1.  Choose : 'Group Option' = 'NRM-CGI'
 2.  Create : 'Collection Code' = 'NRM-CGI'
+
+## Container , 'Storage Container Types'
+1. Group Name = 'NRM-CGI'
+2. Container Type Name = 'Micronic96-CGI'
+3. Container Type ='Micronic-plate-CGI'
+4. Number of Columns = '12'
+5. Number of Rows = '8'
+6 -> '96' Total Number of wells
 
 
