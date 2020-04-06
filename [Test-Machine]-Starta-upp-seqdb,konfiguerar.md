@@ -23,6 +23,6 @@
 3. Container Type ='Micronic-plate-CGI'
 4. Number of Columns = '12'
 5. Number of Rows = '8'
-6 -> '96' Total Number of wells
+6. is : '96' Total Number of wells
 
 
