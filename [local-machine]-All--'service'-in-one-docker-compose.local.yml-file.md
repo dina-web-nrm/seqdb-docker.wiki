@@ -45,6 +45,8 @@ this is the volume : db_data_psql
 
 
 **browser'
-1. start your browser
+1. start your browser : http://seqdb-local.dina-web.net 
 2. login: 'Admin' /'Admin'
+3. verfi Specimens, should be 0
+4. http://seqdb-local.dina-web.net/specimens.html 
 
