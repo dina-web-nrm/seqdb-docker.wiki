@@ -32,9 +32,9 @@ docker-compose version 1.22.0, build f46880fe
 
 
 
-# SeqDB 
+# SeqDB & Seqpublic
 
-## docker-compose.yml
+## docker-compose.yml (all-in-one : seqdb and seqpublic) 
 
 ```
 version: '3.7'
