@@ -74,5 +74,8 @@ A02	4025809935	3000142742	NRM-CGI-002609	BI000030	Ursus arctos	Hona	2015-08-21	6
 http://seqpublic-local.dina-web.net/
 
 
-- [] Filter by arctos
+
+
+- [X] Filter by arctos : http://seqpublic-local.dina-web.net/?filter[species]=arctos 
+- [X] 96 Specimens .
 - [] Filter by arctos && a date-range
