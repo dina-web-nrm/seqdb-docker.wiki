@@ -6,7 +6,7 @@
 ## check your proxy and the proxies network
 see the end of the docker-compose.local.yml-file
 
-``
+```
 networks:
   default:
     external:
