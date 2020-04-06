@@ -39,8 +39,10 @@ this is the volume : db_data_psql
 
 ## start and verify database
 
-**edit the docker-compose file **
-1. for seqdb -> import-sample-accounts: "true"
+**edit the docker-compose file**
+1. if you don't have a database/volume
+2. for seqdb -> import-sample-accounts: "true"
+3. else -> import-sample-accounts: "false"
 
 **then start the service**
 
