@@ -48,10 +48,10 @@ this is the volume : db_data_psql
 
 **Verify-db**
 
-3. login to the container: seqdb_prod=# docker exec -it shared_db bash
-4. login to the database: seqdb_prod=# psql -d seqdb_prod -U postgres
-5. seqdb_prod=# \dt seqdb.*
-6. seqdb_prod=# \q
+1. login to the container: seqdb_prod=# docker exec -it shared_db bash
+2. login to the database: seqdb_prod=# psql -d seqdb_prod -U postgres
+3. seqdb_prod=# \dt seqdb.*
+4. seqdb_prod=# \q
 
 
 **browser**
