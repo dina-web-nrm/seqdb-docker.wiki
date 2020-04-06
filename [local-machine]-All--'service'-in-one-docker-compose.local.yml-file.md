@@ -56,11 +56,11 @@ see: https://github.com/dina-web-nrm/seqdb-docker/wiki/%5BTest-Machine%5D-Starta
  
 
 ### load data
-from this file : 
+[from this file](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example.xlsx)
 
 ### Verify  seqpublic
 http://seqpublic-local.dina-web.net/
 
 
-[] Filter by arctos
-[] Filter by arctos && a date-range
+- [] Filter by arctos
+- [] Filter by arctos && a date-range
