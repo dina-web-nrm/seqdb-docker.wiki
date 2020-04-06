@@ -12,6 +12,24 @@ docker-compose version 1.22.0, build f46880fe
 
 ***
 
+# Services on this machine
+
+## proxy
+* nginx proxy (creates the network : **proxy-docker_default**)
+
+## SeqDB
+* seqdb : https://seqdb-beta.dina-web.net/ 
+* seqpublic : https://seqpublic-beta.dina-web.net/
+* shared_db : common database for seqdb and seqpublic
+
+## Redmine
+* redmine_server
+* redmine_database
+
+
+
+
+
 # docker-compose.yml
 
 version: '3.0'
