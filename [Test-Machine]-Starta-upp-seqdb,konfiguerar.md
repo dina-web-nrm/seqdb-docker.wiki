@@ -17,12 +17,21 @@
 1.  Choose : 'Group Option' = 'NRM-CGI'
 2.  Create : 'Collection Code' = 'NRM-CGI'
 
-## Container , 'Storage Container Types'
+## Storage
+
+### Container , 'Storage Container Types'
 1. Group Name = 'NRM-CGI'
 2. Container Type Name = 'Micronic96-CGI'
 3. Container Type ='Micronic-plate-CGI'
 4. Number of Columns = '12'
 5. Number of Rows = '8'
 6. is : '96' Total Number of wells
+
+### Storage Container.
+1. Add New Container
+2. [test file](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example.xlsx)
+3. Group Options = 'NRM-CGI'
+4. with container name = '3000142742'
+5. Select a Storage Type -> 'Micronic96-CGI'
 
 
