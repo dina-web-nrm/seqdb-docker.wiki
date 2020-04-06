@@ -29,13 +29,15 @@ this is the volume : db_data_psql
 
 ## start and verify database
 
-edit the docker-compose file 
+**edit the docker-compose file **
 1. for seqdb -> import-sample-accounts: "true"
 
-then start the service
+**then start the service**
+
 1. start the services : `make up`
 
-Verify-db:
+**Verify-db**
+
 3. login to the container: seqdb_prod=# docker exec -it shared_db bash
 4. login to the database: seqdb_prod=# psql -d seqdb_prod -U postgres
 5. seqdb_prod=# \dt seqdb.*
