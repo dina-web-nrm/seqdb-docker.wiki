@@ -57,11 +57,6 @@ this is the volume : db_data_psql
 see: https://github.com/CGI-NRM/SeqDB-documentation/wiki/%5BCGI%5D-NRM-Genotype-Import,-testing-the-public-UI
  
 
-### Felaktiga-koordinater : load data (Container name = '3000142742') 
-[from this file](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example.xlsx)
-1. http://seqdb-local.dina-web.net/specimens.html
-2. Should be 96 specimens
-
 ### WGS84: load data (change +1  -> Container name = '3000142742')
 [from this file, wgs](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example-wgs84.xlsx)
 1. http://seqdb-local.dina-web.net/specimens.html
