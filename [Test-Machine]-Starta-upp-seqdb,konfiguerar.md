@@ -1,4 +1,4 @@
-# version 3.37 Snapshot
+# version 3.37 Snapshot (docker Image = Version 3.37-SNAPSHOT)
 
 # Skapa
 
@@ -31,7 +31,7 @@
 1. Add New Container
 2. [test file](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example.xlsx)
 3. Group Options = 'NRM-CGI'
-4. with container name = '3000142742'
+4. with container name = '3000142742' ( the file has date ='2015-09-23')
 5. Select a Storage Type -> 'Micronic96-CGI'
 
 ```
@@ -40,3 +40,7 @@ A01	4025809934	3000142742	NRM-CGI-002610	BI000030	Ursus arctos	Hona	2015-09-23	7
 
 ```
 
+## Import file
+
+1. Importer: 'NRM Genotype'
+2. Group: 'NRM-CGI'
