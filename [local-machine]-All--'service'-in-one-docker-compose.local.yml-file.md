@@ -4,6 +4,14 @@
 # docker-compose.local.yml
 
 ## check your proxy and the proxies network
+see the end of the docker-compose.local.yml-file
+
+``
+networks:
+  default:
+    external:
+       name: <name-of-the-file>
+``` 
 
 ## volumes
 
@@ -17,4 +25,7 @@ this is the volume : db_data_psql
 4. stop the services : `docker-compose -f docker-compose.local.yml down`
 5. erase the volume 
 6. `docker volume rm seqdb-docker_db_data_psql `
+7. start the services : `make up`
+
+
 
