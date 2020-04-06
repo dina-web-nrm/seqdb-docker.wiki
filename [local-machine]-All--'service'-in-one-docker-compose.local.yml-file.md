@@ -78,4 +78,4 @@ http://seqpublic-local.dina-web.net/
 
 - [X] Filter by arctos : http://seqpublic-local.dina-web.net/?filter[species]=arctos 
 - [X] 96 Specimens .
-- [] Filter by arctos && a date-range
+- [] Filter by arctos && a date-range (date range in the file is 2015-09-01 to 2015-12-31)
