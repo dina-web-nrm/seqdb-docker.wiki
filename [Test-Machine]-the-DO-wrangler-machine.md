@@ -34,6 +34,17 @@ docker-compose version 1.22.0, build f46880fe
 
 # SeqDB & Seqpublic
 
+## .env-file
+```
+IMAGE=seqdb:3.38-SNAPSHOT
+IMAGE-PUBLIC=seqdb-public-ui:3.35 
+```
+
+## URL:s
+
+1. seqdb-beta.dina-web.net
+2. seqpublic-beta.dina-web.net
+
 ## docker-compose.yml (all-in-one : seqdb and seqpublic) 
 
 ```
