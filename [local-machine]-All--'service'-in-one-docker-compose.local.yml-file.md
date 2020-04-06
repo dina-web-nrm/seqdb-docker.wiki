@@ -1,7 +1,7 @@
 # Makefile
  
 
-# seqpublic-local.dina-web.net
+# docker-compose.local.yml
 
 ## check your proxy and the proxies network
 
@@ -14,6 +14,7 @@ this is the volume : db_data_psql
 1. list volumes, check if volume is there
 2. `docker volume ls` or `docker volume ls | grep db_data_psql`
 3. check the result : `local               seqdb-docker_db_data_psql `
-3. erase the volume 
-4. `docker volume rm seqdb-docker_db_data_psql `
+4. stop the services : `docker-compose -f docker-compose.local.yml down`
+5. erase the volume 
+6. `docker volume rm seqdb-docker_db_data_psql `
 
