@@ -57,6 +57,8 @@ see: https://github.com/dina-web-nrm/seqdb-docker/wiki/%5BTest-Machine%5D-Starta
 
 ### load data (Container name = '3000142742')
 [from this file](https://github.com/CGI-NRM/SeqDB-documentation/blob/master/sample-files/cgi/nrm-importer-example.xlsx)
+1. http://seqdb-local.dina-web.net/specimens.html
+2. Should be 96 specimens
 
 ### Verify  seqpublic
 http://seqpublic-local.dina-web.net/
