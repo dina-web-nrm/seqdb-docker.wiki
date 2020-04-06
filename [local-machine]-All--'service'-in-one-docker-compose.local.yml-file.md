@@ -1,6 +1,10 @@
-# version -> 
+# github, branch ='test'
 
-* Version 3.37-SNAPSHOT 
+https://github.com/dina-web-nrm/seqdb-docker/tree/test
+
+
+
+* stated in the seqdb -> Version 3.37-SNAPSHOT 
 * IMAGE=seqdb:3.38-SNAPSHOT
 * IMAGEPUBLIC=seqdb-public-ui:3.35
 
