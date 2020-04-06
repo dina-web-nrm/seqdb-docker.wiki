@@ -44,3 +44,7 @@ this is the volume : db_data_psql
 6. seqdb_prod=# \q
 
 
+**browser'
+1. start your browser
+2. login: 'Admin' /'Admin'
+
