@@ -10,7 +10,8 @@
 
 ## Group (Account -> 'View Groups')
 
-1. Create : 'NRM-CGI'
+1. Create Group : 'NRM-CGI'
+2. read, write, delete, create
 
 ## Specimen Collection
 1.  Choose : 'Group Option' = 'NRM-CGI'
