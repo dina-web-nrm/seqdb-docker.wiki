@@ -65,6 +65,14 @@ see: https://github.com/CGI-NRM/SeqDB-documentation/wiki/%5BCGI%5D-NRM-Genotype-
 1. http://seqdb-local.dina-web.net/specimens.html
 2. Should be 96 specimens
 
+```
+Position	Tube	Container Name	NRMID	IndividID	Species	Sex	date	Latitude (WGS84)	Longitude (WGS84)	Municipal	County	MU09 - 1	MU09 - 2	MU10 - 1	MU10 - 2	MU05 - 1	MU05 - 2	MU23 - 1	MU23 - 2	MU51 - 1	MU51 - 2	MU59 - 1	MU59 - 2	G10L - 1	G10L- 2	MU50 - 1	MU50 - 2
+A01	4025809934	3000142742	NRM-CGI-002610	BI000030	Ursus arctos	Hona	2015-09-23	64,4238	14,4545	Strömsund (S)	Jämtlands län (S)	104	116	151	151	127	127	173	176	142	150	246	248	172	182	130	136
+A02	4025809935	3000142742	NRM-CGI-002609	BI000030	Ursus arctos	Hona	2015-08-21	64,4113	14,5071	Strömsund (S)	Jämtlands län (S)	110	120	143	151	125	127	170	172	150	150	246	256	182	182	124	124
+
+
+``` 
+
 ### Verify  seqpublic
 http://seqpublic-local.dina-web.net/
 
