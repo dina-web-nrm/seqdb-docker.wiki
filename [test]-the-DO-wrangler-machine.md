@@ -1,9 +1,13 @@
+# History
+- updated : 2020-04-06 
+
+
 # versions
 ## docker version
-Version:      17.03.0-ce
+Version:      19.03.5, build 633a0ea838
 
 ## docker-compose -version
-docker-compose version 1.11.2, build dfed245
+docker-compose version 1.22.0, build f46880fe
 
 
 ***
