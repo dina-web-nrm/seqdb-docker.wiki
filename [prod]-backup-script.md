@@ -13,8 +13,21 @@ docker exec shared_db sh -c 'exec  pg_dump -U postgres seqdb_prod' > ${TARGET}/$
 echo $NOW >> biobackup.log
 scp ${TARGET}/${POSTGRES_DB}_${NOW}.sql biobackup.nrm.se:/backup/SEQDB &>>biobackup.log
 ```
-## crontab.
 
-root is running the following job<p>
-`45 14 * * * cd /home/dina/repos/seqdb-docker/bin && ./backup-to-isit.sh`
+## login to biobackup (for root-user)
+1. /root/.ssh
+
+```
+root@seqdb-as:~/.ssh# cat config 
+Host biobackup
+  Hostname 193.10.57.124
+  User ingierli
+  IdentityFile ~/.ssh/biobackup_rsa
+```
+
+## crontab -l for root
+```
+45 14 * * * cd /home/dina/repos/seqdb-docker/bin && ./backup-to-isit.sh
+45 12 * * * cd /home/dina/repos/vegadare-docker/bin && ./backup-to-isit.sh'
+```
 
